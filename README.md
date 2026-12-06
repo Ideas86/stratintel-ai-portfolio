@@ -23,6 +23,12 @@ The 1-minute, 55-second silent demonstration uses actual prototype screenshots a
 
 ![StratIntel AI executive dashboard](portfolio/01-executive-dashboard.webp)
 
+## Case Studies & Experimentation
+
+**[One Source, Three Business Decisions: Testing StratIntel AI](case-studies/01-strategic-context-experiment.md)** — December 6, 2026
+
+An exploratory experiment using the same UpClear announcement across vendor evaluation, competitive intelligence and investment analysis. The results revealed the importance of decision-maker context, exposed limitations in automated quality review and informed the proposed Strategic Context feature for version 1.1.
+
 ## Business problem
 
 Business leaders need to understand which market developments matter, what actions they should consider and how much confidence to place in the evidence. Collecting information, analyzing it and checking recommendations across disconnected tools can create unnecessary manual work. AI can accelerate these tasks, but unverified claims and incomplete outputs can undermine decisions.
