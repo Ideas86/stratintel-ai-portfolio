@@ -8,6 +8,10 @@ A working, AI-assisted prototype that converts supplied market intelligence into
 
 ## Portfolio demonstration
 
+
+https://github.com/user-attachments/assets/a0676ad8-1112-4854-ac48-976f03358eb2
+
+
 The 1-minute, 55-second silent demonstration uses actual prototype screenshots and recorded application interactions. It illustrates the submission form, seven-module automation, dashboard, strategic analysis, AI quality review and human oversight. The demonstration does not require access to the live application or spreadsheet.
 
 - [Watch or download the demonstration video](portfolio/StratIntel-AI-Demo.mp4)
