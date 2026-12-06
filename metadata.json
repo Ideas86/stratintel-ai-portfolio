@@ -1,0 +1,6 @@
+{
+  "name": "StratIntel AI",
+  "description": "Strategic Intelligence & Decision Support System transforming raw market intelligence into research findings, strategic recommendations, and evidence-reviewed executive briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
