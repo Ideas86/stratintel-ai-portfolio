@@ -29,6 +29,10 @@ The 1-minute, 55-second silent demonstration uses actual prototype screenshots a
 
 An exploratory experiment using the same UpClear announcement across vendor evaluation, competitive intelligence and investment analysis. The results revealed the importance of decision-maker context, exposed limitations in automated quality review and informed the proposed Strategic Context feature for version 1.1.
 
+**[When AI QA Passes a Report: A GTM Evidence Validation Experiment](case-studies/02-gtm-intelligence-validation.md)** — December 22, 2026
+
+An actual public-source Salesforce intelligence run using Gemini 3.6 Flash. The automated quality reviewer gave the report 96/100 (PASS), but a separate AI-assisted source check found two assertions requiring revision. The evidence record, original reports and a separate synthetic cadence-validation exercise are available in the [interactive HTML lab](portfolio/StratIntel_GTM_Cadence_Validation_Lab.html) (download the file and open it locally). Human approval was pending at capture; no sales pilot or CRM execution was performed.
+
 ## Business problem
 
 Business leaders need to understand which market developments matter, what actions they should consider and how much confidence to place in the evidence. Collecting information, analyzing it and checking recommendations across disconnected tools can create unnecessary manual work. AI can accelerate these tasks, but unverified claims and incomplete outputs can undermine decisions.
@@ -75,13 +79,13 @@ The seven-module Make scenario is the processing engine. The web application rea
 | Authentication | Firebase and Google sign-in |
 | Data | Google Sheets API and Google Drive metadata access |
 | Workflow orchestration | Make.com |
-| AI processing | Gemini 3.5 Flash-Lite (model ID used in test runs: `gemini-3.5-flash-lite`) |
+| AI processing | Gemini 3.5 Flash-Lite (`gemini-3.5-flash-lite`) in earlier development runs; Gemini 3.6 Flash (`gemini-3.6-flash`) in later recorded runs, including Case Study #2 |
 | AI-assisted development | Google AI Studio and ChatGPT |
 | Version control | GitHub |
 
 ## Testing and iteration
 
-Five intelligence records were used during development across industrial robotics and enterprise software: two public-company announcement summaries and three synthetic test submissions, including a controlled retest.
+The five original development records below span industrial robotics and enterprise software: two public-company announcement summaries and three synthetic test submissions, including a controlled retest. Later experiments use public-source business intelligence and are documented in the case studies above.
 
 | Test | What was evaluated | Observed outcome |
 | --- | --- | --- |
